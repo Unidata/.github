@@ -56,15 +56,15 @@ Instances of unacceptable behavior may also be reported:
 
 * To [The Chief Human Resources Officer](mailto:chro@ucar.edu) who serves as UCAR’s Section 504, Title VI, VII and IX Coordinator;
 * Through [UCAR’s Reporting a Concern website](https://www.ucar.edu/who-we-are/ethics); or
-* Anonymously through UCAR’s [EthicsPoint Hotline](https://www2.fin.ucar.edu/ethics/anonymous-reporting).
+* Anonymously through UCAR’s [EthicsPoint Hotline](https://secure.ethicspoint.com/domain/media/en/gui/58572/).
 
-Complaints received by UCAR will be handled pursuant to the procedures outlined in [UCAR's Harassment Reporting and Complaint Procedure](https://sundog.ucar.edu/Interact/Pages/Content/Document.aspx?id=5140).
+Complaints received by UCAR will be handled pursuant to the procedures outlined in UCAR's Harassment Reporting and Complaint Procedure.
 Complaints to UCAR will be held as confidential as practicable under the circumstances, and retaliation against a person who initiates a complaint or an inquiry about inappropriate behavior will not be tolerated.
 
-If you require a reasonable accommodation due to a disability or for assistance as an individual with Limited English Proficiency (LEP), please contact [UCAR's Chief Human Resources Officer]()(mailto:chro@ucar.edu).
+If you require a reasonable accommodation due to a disability or for assistance as an individual with Limited English Proficiency (LEP), please contact [UCAR's Chief Human Resources Officer](mailto:chro@ucar.edu).
 
 Any Contributor can use these reporting methods even if they are not directly affiliated with UCAR.
-The Frequently Asked Questions (FAQ) page for reporting is [here](https://www2.fin.ucar.edu/procedures/hr/reporting-faqs).
+The Frequently Asked Questions (FAQ) page for reporting is [here](https://secure.ethicspoint.com/domain/media/en/gui/58572/faq.pdf).
 
 ## Consequences
 Upon receipt of a complaint, the project administrator(s) may take any action deemed necessary and appropriate under the circumstances.
@@ -90,6 +90,6 @@ When responding to complaints, UCAR HR will do so based on the latest published 
 Therefore, any project-specific changes should follow the [Process for Changes](#process-for-changes) section above.
 
 As an Equal Employment Opportunity Employer and recipient of federal funds, UCAR complies with Title VI, Title VII, and Title IX of the Civil Rights Act; the Rehabilitation Act of 1973, as amended, and the Age Discrimination in Employment Act of 1975, as amended.
-See [UCAR’s Nondiscrimination Statement](https://web.archive.org/web/20240713022703/https://www.ucar.edu/who-we-are/ethics-integrity/nondiscrimination).
+See [UCAR’s Nondiscrimination Statement](https://www.ucar.edu/who-we-are/ethics-integrity/nondiscrimination).
 
-Rev. May 2024
+Rev. Dec 2026
